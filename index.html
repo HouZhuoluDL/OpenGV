@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OpenGV - 次世代卫星与无人机视觉处理引擎">
+    <title>OpenGV | 空间智能的未来</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="nav-container">
+            <div class="logo">OpenGV<span class="dot">.</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#features">核心技术</a></li>
+                    <li><a href="#showcase">视觉案例</a></li>
+                    <li><a href="#contact" class="btn-primary">联系合作</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-bg"></div> <div class="hero-content fade-in">
+            <h1>从上帝视角<br>重建数字世界</h1>
+            <p class="subtitle">专为卫星与无人机设计的摄影测量与光束法平差（Bundle Adjustment）解决方案。</p>
+            <div class="cta-group">
+                <a href="#features" class="btn-white">探索技术</a>
+                <a href="#contact" class="btn-link">了解解决方案 <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section-dark">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>重新定义<span class="gradient-text">空间计算</span></h2>
+                <p>结合传统几何算法与现代深度学习，实现亚像素级精度。</p>
+            </div>
+            
+            <div class="bento-grid">
+                <div class="card card-large fade-in">
+                    <i class="fas fa-satellite card-icon"></i>
+                    <h3>多源异构图像配准</h3>
+                    <p>无论是卫星推扫式影像还是无人机帧幅式影像，OpenGV 都能实现高精度自动化匹配，消除几何畸变。</p>
+                </div>
+                <div class="card card-small fade-in">
+                    <i class="fas fa-cubes card-icon"></i>
+                    <h3>大规模 BA 优化</h3>
+                    <p>支持百万级参数的光束法平差，算力优化。</p>
+                </div>
+                <div class="card card-small fade-in">
+                    <i class="fas fa-layer-group card-icon"></i>
+                    <h3>语义三维建模</h3>
+                    <p>不仅仅是点云，更是带有语义信息的数字孪生。</p>
+                </div>
+                <div class="card card-wide fade-in">
+                    <i class="fas fa-microchip card-icon"></i>
+                    <h3>端侧实时处理</h3>
+                    <p>针对嵌入式设备优化，让无人机具备边缘计算能力。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-specs" class="section-gray">
+        <div class="container flex-row">
+            <div class="text-block fade-in">
+                <h2>精度，<br>哪怕是万分之一。</h2>
+                <p>在摄影测量中，误差意味着失败。我们采用鲁棒核函数与自适应权重策略，确保在极端光照或纹理缺失区域依然保持鲁棒性。</p>
+                <ul class="spec-list">
+                    <li><i class="fas fa-check-circle"></i> 亚像素级角点检测</li>
+                    <li><i class="fas fa-check-circle"></i> 全局统一坐标系校正</li>
+                    <li><i class="fas fa-check-circle"></i> GPU 加速矩阵运算</li>
+                </ul>
+            </div>
+            <div class="image-block fade-in">
+                <div class="placeholder-tech-img">
+                    <span>Algorithm Visualization</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-black">
+        <div class="container text-center fade-in">
+            <h2>准备好开启新视界了吗？</h2>
+            <p>无论你是科研机构还是商业测绘团队，OpenGV 都能为你赋能。</p>
+            <a href="mailto:OpenGV@gmail.com" class="btn-primary-large">联系我们</a>
+            <div class="contact-info">
+                <span><i class="fas fa-envelope"></i> OpenGV@gmail.com</span>
+                <span><i class="fas fa-map-marker-alt"></i> 武汉大学教学实验大楼/中国湖北省武汉市</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 OpenGV Project. Designed by a PhD for the World.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
